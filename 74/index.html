@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>テキスト追加</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div id="home">
+    <h1>タスク管理</h1>
+    <div id="content">
+        <input type="text" id="textInput" placeholder="文字を入力" oninput="outputtext()">
+        <button id="addButton" onclick="pushbtn()" disabled>追加</button>
+        <button id="deleteButton" onclick="deleteSelected()">削除</button>
+    </div>
+  <div id="list"></div>
+</div>
+
+</body>
+</html>
